@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://bybbeh5x0rbv1"]
+
+[ext_resource type="Script" uid="uid://ddpcrkhypw6nt" path="res://scripts/main.gd" id="1_o5qli"]
+
+[node name="main" type="Control" unique_id=1622221493]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 47.0
+offset_top = 41.0
+offset_right = 87.0
+offset_bottom = 81.0
+script = ExtResource("1_o5qli")
+
+[node name="Timer" type="Timer" parent="." unique_id=521787938]
+
+[node name="WelcomeDialog" type="AcceptDialog" parent="." unique_id=1662402174]
+oversampling_override = 1.0
+
+[node name="PermissionDialog" type="ConfirmationDialog" parent="." unique_id=1249041310]
+
+[node name="Col" type="VBoxContainer" parent="." unique_id=1241558217]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -46.0
+offset_top = -38.5
+offset_right = 1065.0
+offset_bottom = 567.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Col" unique_id=651832732]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Button" type="Button" parent="Col" unique_id=1425924249]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Row1" type="HBoxContainer" parent="Col" unique_id=871740484]
+layout_mode = 2
+
+[node name="BuyButton" type="Button" parent="Col/Row1" unique_id=942335709]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="ResetButton" type="Button" parent="Col/Row1" unique_id=2117801834]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="GenLabel" type="Label" parent="Col" unique_id=1612093747]
+unique_name_in_owner = true
+layout_mode = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="LogPanel" type="RichTextLabel" parent="Col" unique_id=1143937222]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="ChatLog" type="RichTextLabel" parent="Col" unique_id=418517470]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="InputRow" type="HBoxContainer" parent="Col" unique_id=415002778]
+layout_mode = 2
+
+[node name="ChatInput" type="LineEdit" parent="Col/InputRow" unique_id=847406311]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="SendButton" type="Button" parent="Col/InputRow" unique_id=1535441571]
+unique_name_in_owner = true
+layout_mode = 2

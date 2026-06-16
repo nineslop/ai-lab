@@ -1,0 +1,11 @@
+.godot/
+
+/build/
+/export/
+/android/
+
+*.translation
+*.tmp
+
+.DS_Store
+Thumbs.db
